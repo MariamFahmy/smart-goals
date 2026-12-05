@@ -1,5 +1,6 @@
 import './App.css'
 
+
 function App() {
   return (
     <>
@@ -18,6 +19,10 @@ function App() {
       <textarea name="relevant" />
       <h2>Time-bound</h2>
       <p>By what date and time do you need to reach your goal?</p>
+      <input
+        type="date"
+      />
+      <input type="time" /> 
     </>
   )
 }
